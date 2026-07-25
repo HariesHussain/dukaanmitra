@@ -188,4 +188,4 @@ DukaanMitra implements a **two-layer guardrail system**:
 
 ## 📜 License
 
-Open-source. Built for the Kaggle AI Agents Intensive Vibe Coding Capstone 2026.
+Open-source. Built for the Kaggle AI Agents Intensive Vibe Coding Capstone 2026.  
